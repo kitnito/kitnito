@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://youtu.be/KyMnlFNgSyM?si=T1jRCqOwveC5sua-">
+    <img src="https://file.garden/ade0uRrc7hT3IuzM/5c513965a41e1817af5e84e7a0e954e3.jpg" width="800" alt="Alt text">
+  </a>
+</p>
 
-<!--
-**kitnito/kitnito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <details>
+  <summary> <p align="center"> $\color{#e2c27f}{\textsf{About me!!!!}}$ </summary>
 
-Here are some ideas to get you started:
+ <p align="left"> Hello, my name is KinitoPET but you can just call me Kinito!/jk
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+   <p align="left"> ok in all seriousness though, my name is Cheeze It (Syd's WORST archnemesis, heh)... You can call me Cheeze, Kit, or Kinito :D! I'm very shy and I dont talk a lot, I'm a very nice person though! Feel free to interact and cud/sit with me :)
+
+<p align="left"> Kinito selfshipper! I don't mind sharing!!
+
+  <p align="left"> I recently made a gh account cuz Syd kept begging :/ <sub> and he helped me with this ig...
+</details>
+</div>

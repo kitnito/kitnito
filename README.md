@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://youtu.be/KyMnlFNgSyM?si=T1jRCqOwveC5sua-">
-    <img src="https://file.garden/ade0uRrc7hT3IuzM/5c513965a41e1817af5e84e7a0e954e3.jpg" width="800" alt="Alt text">
+    <img src="https://youtu.be/t685evV-HM8?si=YhU_acyW3YjwyMbn" width="800" alt="Alt text">
   </a>
 </p>
 

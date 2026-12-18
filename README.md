@@ -19,4 +19,8 @@ Hello, I just lurk around the internet and sit with some of my friends, I'm a ve
 
 I might come off as dry, so my bad I'm trying to sound less dry by using emoticons/emojis in my messages!
 
+very unimportant + small ramble
+
+please do not come to me as Verity, Idk abt me but I heavily dislike that thing 💔💔. I'm fully aware of how dramatic i am, idk why i even dislike Verity :(. you may still interact w me tho! gahh i jst remembered tht people ship Kinito with Verity I. LEAVE ME ALONE
+
 </details>

@@ -15,7 +15,7 @@
 
 /Syd, He/It/Any
 
-Hello, I just lurk around the internet and sit with some of my friends, I'm a very friendly person but I don't talk much... I don't know how to comfort but I'll always try to anyway. I'm 15 y/o and I love KinitoPET
+Hello, I just lurk around the internet and sit with people and/or some of my friends, I'm a very friendly person but I don't talk much... I don't know how to comfort but I'll always try to anyway. I'm 15 y/o and I love KinitoPET
 
 I might come off as dry, so my bad I'm trying to sound less dry by using emoticons/emojis in my messages!
 

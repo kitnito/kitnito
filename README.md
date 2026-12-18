@@ -21,6 +21,6 @@ I might come off as dry, so my bad I'm trying to sound less dry by using emotico
 
 very unimportant + small ramble
 
-please do not come to me as Verity, Idk abt me but I heavily dislike that thing 💔💔. I'm fully aware of how dramatic i am, idk why i even dislike Verity :(. you may still interact w me tho! gahh i jst remembered tht people ship Kinito with Verity I. LEAVE ME ALONE
+please do not come to me as Verity (joking), Idk abt me but I heavily dislike that thing 💔💔. I'm fully aware of how dramatic i am, i srsly dunno why i even dislike Verity :(.. I DONT EVEN KNOW ABT IT, other than it being a minecraft mod or smth. you may still interact w me tho! gahh i jst remembered tht people ship Kinito with Verity I. LEAVE ME ALONE
 
 </details>
